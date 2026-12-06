@@ -12,7 +12,7 @@ A personality and skillset for building AI agents that help founders validate id
 
 ## What's Included
 
-- **SOUL.md** — Core personality (~5.9KB), including the **Skill Router** (which skill to load when) and the workspace convention for logs
+- **SOUL.md** — Core personality, including the **Skill Router** (which skill to load when) and the workspace convention for logs
 - **skills/** — 4 operational skills:
   - `customer-discovery.md` — Interview frameworks, falsification checklists
   - `data-source-finder.md` — Finding real market data (incl. agent-native API research)
